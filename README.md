@@ -11,6 +11,7 @@
 
 I'm **Youssef**, a full-stack developer in training at **1337 Coding School** (Khouribga), part of the **42 Network**.
 I build web applications with **React + TypeScript** on the front and **NestJS + Prisma** on the back, shipped with **Docker** — on top of a solid **C / C++ / Unix** foundation from the 42 common core.
+I'm also into **web security**: I practise on the **PortSwigger Web Security Academy** labs with **Burp Suite** on **Kali Linux** (path traversal, access control, authentication, file upload, SSRF).
 
 ### 🧰 My toolkit
 
@@ -19,6 +20,8 @@ I build web applications with **React + TypeScript** on the front and **NestJS +
 | <img src="https://skillicons.dev/icons?i=c,cpp,js,ts,bash" height="40"> | <img src="https://skillicons.dev/icons?i=nodejs,nestjs,prisma,postgres" height="40"> |
 | **Frontend** | **Infrastructure & tools** |
 | <img src="https://skillicons.dev/icons?i=react,html,css,tailwind" height="40"> | <img src="https://skillicons.dev/icons?i=docker,nginx,linux,git,github,vscode" height="40"> |
+| **Security & pentesting** | **Learning & practice** |
+| <img src="https://img.shields.io/badge/Burp_Suite-0d1117?style=for-the-badge&logo=burpsuite&logoColor=FF6633" alt="Burp Suite"> <img src="https://img.shields.io/badge/PortSwigger_Academy-0d1117?style=for-the-badge&logo=portswigger&logoColor=FF6633" alt="PortSwigger Academy"> <img src="https://img.shields.io/badge/Kali_Linux-0d1117?style=for-the-badge&logo=kalilinux&logoColor=557C94" alt="Kali Linux"> <img src="https://img.shields.io/badge/WPScan-0d1117?style=for-the-badge&logo=wordpress&logoColor=40BAE6" alt="WPScan"> <img src="https://img.shields.io/badge/SecLists-0d1117?style=for-the-badge&logo=github&logoColor=ffffff" alt="SecLists"> <img src="https://img.shields.io/badge/fingerprintx-0d1117?style=for-the-badge&logo=go&logoColor=ffffff" alt="fingerprintx"> <img src="https://img.shields.io/badge/VirtualBox-0d1117?style=for-the-badge&logo=virtualbox&logoColor=183A61" alt="VirtualBox"> | <img src="https://skillicons.dev/icons?i=nextjs,python" height="40"> |
 
 ### 🚀 Featured project
 
