@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="150" viewBox="0 0 860 150">
+  <rect x="1" y="1" width="858" height="148" rx="14" fill="#0b1220" stroke="#00babc" stroke-opacity=".35"/>
+  <g font-family="Segoe UI,Helvetica,Arial,sans-serif">
+    <rect x="28" y="26" width="44" height="44" rx="8" fill="#00babc"/>
+    <text x="50" y="55" font-size="20" font-weight="700" fill="#0b1220" text-anchor="middle">42</text>
+    <text x="86" y="45" font-size="18" font-weight="700" fill="#e6edf3">ytalai</text>
+    <text x="86" y="64" font-size="12" fill="#8b949e">1337 Coding School · Khouribga · 42cursus · Cadet · Bios</text>
+    <rect x="700" y="28" width="132" height="40" rx="8" fill="#00babc" fill-opacity=".1" stroke="#00babc" stroke-opacity=".4"/>
+    <text x="766" y="44" font-size="10" fill="#8b949e" text-anchor="middle">LEVEL</text>
+    <text x="766" y="61" font-size="15" font-weight="700" fill="#00babc" text-anchor="middle">11.55</text>
+    <text x="28" y="98" font-size="11" fill="#8b949e" letter-spacing="1">LEVEL</text>
+    <text x="832" y="98" font-size="11" fill="#e6edf3" text-anchor="end">11 – 55%</text>
+    <rect x="28" y="106" width="804" height="14" rx="7" fill="#161b22"/>
+    <rect x="28" y="106" width="442" height="14" rx="7" fill="#00babc"/>
+    <text x="249" y="117" font-size="10" font-weight="700" fill="#0b1220" text-anchor="middle">level 11 – 55%</text>
+    <text x="28" y="140" font-size="11" fill="#6e7681">Common core done · ft_transcendence 125 · ft_irc 125 · minishell 125 · Born2beRoot 110</text>
+  </g>
+</svg>
