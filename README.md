@@ -29,20 +29,20 @@ I build web applications with **React + TypeScript** on the front and **NestJS +
 | Project | Stack | What it is | Mark |
 |:--|:--|:--|:--:|
 | ft_transcendence | Web | Final common-core web app | ✅ 125 |
-| ft_irc | C++ | IRC server | ✅ 125 |
-| minishell | C | A small bash-like shell | ✅ 125 |
+| [ft_irc](https://github.com/YoussefTalai/ft_irc) | C++ | IRC server | ✅ 125 |
+| [minishell](https://github.com/YoussefTalai/minishell) | C | A small bash-like shell | ✅ 125 |
 | Inception | Docker | Multi-container infrastructure with Docker Compose | ✅ 100 |
-| cub3d | C | Raycasting 3D engine | ✅ 100 |
+| [cub3d](https://github.com/YoussefTalai/cub3d) | C | Raycasting 3D engine | ✅ 100 |
 | Philosophers | C | Dining philosophers — threads & mutexes | ✅ 100 |
 | CPP Modules 00–09 | C++ | OOP, templates, STL containers & algorithms | ✅ |
 | NetPractice | Network | TCP/IP addressing & routing | ✅ 100 |
 | Born2beRoot | Linux | Hardened Linux server in a VM | ✅ 110 |
-| push_swap | C | Sorting with two stacks | ✅ 100 |
-| fract-ol | C | Fractal explorer | ✅ 100 |
-| minitalk | C | Client/server over UNIX signals | ✅ 100 |
-| get_next_line | C | Read a file line by line | ✅ 100 |
-| ft_printf | C | My own `printf` | ✅ 100 |
-| Libft | C | My own C standard library | ✅ 100 |
+| [push_swap](https://github.com/YoussefTalai/push_swap) | C | Sorting with two stacks | ✅ 100 |
+| [fract-ol](https://github.com/YoussefTalai/fractol) | C | Fractal explorer | ✅ 100 |
+| [minitalk](https://github.com/YoussefTalai/minitalk) | C | Client/server over UNIX signals | ✅ 100 |
+| [get_next_line](https://github.com/YoussefTalai/get_next_line) | C | Read a file line by line | ✅ 100 |
+| [ft_printf](https://github.com/YoussefTalai/ft_printf) | C | My own `printf` | ✅ 100 |
+| [Libft](https://github.com/YoussefTalai/libft) | C | My own C standard library | ✅ 100 |
 | Exam Ranks 02–06 | C / C++ | 42 exams | ✅ 100 |
 
 <p align="center"><sub>Building, breaking, learning — one commit at a time.</sub></p>
